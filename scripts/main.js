@@ -69,11 +69,15 @@
 
   /* ---------- active section ---------- */
   const links = Array.from(doc.querySelectorAll(".nav-links a"));
+  const mobileLinks = Array.from(doc.querySelectorAll(".mobile-links a"));
   const sections = Array.from(doc.querySelectorAll("main section[id]"));
 
-  if (links.length && sections.length && "IntersectionObserver" in window) {
+  if ((links.length || mobileLinks.length) && sections.length && "IntersectionObserver" in window) {
     const setActive = (id) => {
       links.forEach((link) => {
+        link.classList.toggle("is-active", link.getAttribute("href") === `#${id}`);
+      });
+      mobileLinks.forEach((link) => {
         link.classList.toggle("is-active", link.getAttribute("href") === `#${id}`);
       });
     };

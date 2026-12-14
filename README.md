@@ -28,7 +28,7 @@ surendiran-portfolio/
 ├─ assets/
 │  ├─ favicon.svg              graph monogram
 │  ├─ og.jpg                   1200×628 social preview
-│  └─ Surendiran_BJ_Resume.pdf downloadable résumé
+│  └─ Surendiran_BJ_Resume.pdf downloadable resume
 ├─ styles/
 │  └─ main.css                 design system, layout, responsive + reduced-motion
 └─ scripts/
@@ -42,7 +42,7 @@ surendiran-portfolio/
 - **The hero graph** is ~78 nodes on a fibonacci shell with proximity edges, a wireframe core, two orbit rings and a starfield. It reacts to pointer movement, pauses when scrolled out of view or when the tab is hidden, and renders a static frame for `prefers-reduced-motion`.
 - **Project art** is hand-built inline SVG (attack-path graph, Merkle tree + block chain, MinIO storage pool) so there are no image assets to load.
 - **Motion** is progressive: scroll reveals, number counters, 3D card tilt, hover sheens and a soft cursor glow. All of it degrades cleanly without JavaScript or with reduced motion enabled.
-- **Content** is taken from the supplied résumé; the résumé PDF is included for download.
+- **Content** is taken from the supplied resume; the resume PDF is included for download.
 - **No tracking, no cookies, no external JS.** The only third-party request is Google Fonts.
 
 ## Customising
